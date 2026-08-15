@@ -1,0 +1,13 @@
+{
+  "blockedwords.command.reload.success": "BlockedWords: Config reloaded successfully.",
+  "blockedwords.command.reload.failure": "BlockedWords: Failed to reload config, check the server log.",
+  "blockedwords.command.ban.success": "BlockedWords: Banned %s. Their messages will now only be visible to themselves.",
+  "blockedwords.command.ban.already": "BlockedWords: %s is already banned.",
+  "blockedwords.command.unban.success": "BlockedWords: Unbanned %s. Their messages are public again.",
+  "blockedwords.command.unban.notfound": "BlockedWords: %s is not in the ban list.",
+  "blockedwords.command.list.header": "BlockedWords: Current config",
+  "blockedwords.command.list.mode": "  replaceMode: %s",
+  "blockedwords.command.list.words.empty": "  blockedWords: (empty)",
+  "blockedwords.command.list.words": "  blockedWords: %s",
+  "blockedwords.command.list.replacements": "  replacementTexts: %s"
+}

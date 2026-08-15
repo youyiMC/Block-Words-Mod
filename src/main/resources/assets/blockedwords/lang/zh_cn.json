@@ -1,0 +1,13 @@
+{
+  "blockedwords.command.reload.success": "BlockedWords: 配置已成功热加载。",
+  "blockedwords.command.reload.failure": "BlockedWords: 配置加载失败，请查看服务器日志。",
+  "blockedwords.command.ban.success": "BlockedWords: 已屏蔽玩家 %s，其聊天消息将仅本人可见。",
+  "blockedwords.command.ban.already": "BlockedWords: 玩家 %s 已在屏蔽名单中。",
+  "blockedwords.command.unban.success": "BlockedWords: 已解除玩家 %s 的屏蔽，其聊天消息恢复公开。",
+  "blockedwords.command.unban.notfound": "BlockedWords: 玩家 %s 不在屏蔽名单中。",
+  "blockedwords.command.list.header": "BlockedWords: 当前配置",
+  "blockedwords.command.list.mode": "  replaceMode: %s",
+  "blockedwords.command.list.words.empty": "  blockedWords:（空）",
+  "blockedwords.command.list.words": "  blockedWords: %s",
+  "blockedwords.command.list.replacements": "  replacementTexts: %s"
+}
